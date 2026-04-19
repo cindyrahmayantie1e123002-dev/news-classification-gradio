@@ -1,0 +1,7 @@
+gradio
+tensorflow
+torch
+transformers
+scikit-learn
+Sastrawi
+numpy
